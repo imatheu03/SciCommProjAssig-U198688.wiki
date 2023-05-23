@@ -7,6 +7,8 @@ The process of calcium imaging involves the **use of fluorescent calcium indicat
 Once the imaging data is acquired, it undergoes **several steps of analysis**. Pre-processing techniques, such as motion correction and image registration, are applied to correct for movement artifacts and align the images over time. Subsequently, **regions of interest (ROIs) are identified, representing individual neurons or groups of neurons within the field of view**.
 
 ![image](https://github.com/imatheu03/SciCommProjAssig-U198688/assets/132487259/e71ad17e-d62a-445d-8744-4e5c4b6850a9)
+_Figure 6 in: Fuster Palà, Auba. “In vitro neuronal cultures and network analysis to build a proof-of-concept biological computing AI device.” (2022)_
+
 
 The fluorescence signals from the ROIs are extracted, and various computational methods are employed to analyze the data. **Signal processing techniques, including deconvolution algorithms, can estimate the underlying spike trains from the calcium traces, providing a more direct measure of neuronal firing rates. Correlation analysis allows researchers to explore the functional connectivity between neurons and identify patterns of synchronized activity**.
 
