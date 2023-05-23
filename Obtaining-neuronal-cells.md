@@ -14,6 +14,7 @@ Thawing lt-NES cells involved incubating the frozen cells in a water bath until 
 During the priming phase, **Default Defined Medium (DDM) was used as the culture medium**. The priming protocol lasted approximately seven days and involved the **progressive removal of growth factors and the addition of differentiation factors to push the cells toward a cortical phenotype**. For differentiation into cortical neurons, **Neuronal Differentiation Medium (NDM) was used as the culture medium**. The differentiation protocol included the final passaging of cells in a mixture of DDM and NDM, plating the cells on coated wells, and subsequent media changes with NDM every 2 or 3 days.
 
 ![image](https://github.com/imatheu03/SciCommProjAssig-U198688/assets/132487259/4caa4ab5-2e65-4ae1-97f3-b3cd3ad42f51)
+_Figure 6 in: Fuster Palà, Auba. “In vitro neuronal cultures and network analysis to build a proof-of-concept biological computing AI device.” (2022)_
 
 In summary, the process involved several stages, including the reprogramming of fibroblasts into iPSCs, predifferentiation into lt-NES cells, priming of cells to neuroblasts and differentiation into cortical neurons. Specific culture media, coating procedures, and growth factors were used at different stages to support the growth, maintenance, and differentiation of the cells.
 
@@ -25,6 +26,7 @@ The study at hand describes a method for preparing rat primary cultures from emb
 In the first step, the **PDMS is prepared using the SYLGARD 184 Silicone Elastomer Kit**. A mixture of silicone elastomer base and curing agent is mixed and poured into a glass dish. It is then cured in an oven. The PDMS is designed with **different topographical patterns using printed board technology** to generate a master mold.
 
 ![image](https://github.com/imatheu03/SciCommProjAssig-U198688/assets/132487259/1e9859a6-bf65-4033-89b9-66896bf3cd89)
+_Figure 6 in: Fuster Palà, Auba. “In vitro neuronal cultures and network analysis to build a proof-of-concept biological computing AI device.” (2022)_
 
 Next, the culture's base is prepared. Coverslips are cleaned using nitric acid, washed with distilled water, dehydrated in ethanol, and dried. The **PDMS patterned sheet is perforated and the molds are deposited over the coverslips**. The combinations of molds and coverslips are autoclaved to bond them together. A **coating of adhesive protein Poly-L-Lysine or Poly-D-Lysine** is applied, and the coverslips are placed in a culture plate.
 
