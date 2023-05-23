@@ -13,3 +13,4 @@ As the project evolves, it continues to attract additional funding and expand it
 If you would like to investigate some more about this outstanding project, you can check their **online web**!
 https://neuchip.eu/
 ![image](https://github.com/imatheu03/SciCommProjAssig-U198688/assets/132487259/f8f38753-7782-439c-8eab-e9c63e6b8958)
+_Screenshot taken from the NeuChip web's main page_
