@@ -3,6 +3,8 @@ As mentioned in the main page of the repository, a key part of this study was **
 
 ###  Obtaining human iPSC-derived cortical neurons
 
+![image](https://github.com/imatheu03/SciCommProjAssig-U198688/assets/132487259/4caa4ab5-2e65-4ae1-97f3-b3cd3ad42f51)
+
 The process of generating human neuronal cell lines for research purposes involves multiple stages. Initially, **fibroblasts are obtained from a patient biopsy and reprogrammed into induced pluripotent stem cells (iPSCs) using the Yamanaka factors protocol**. These iPSCs are then predifferentiated into neural progenitors known as **long-term Neuronal Epithelial Stem (lt-NES) cells**. The lt-NES cells, which were initially frozen, are thawed and can be maintained in the same progenitor state or primed to obtain neuroblasts. The priming process typically takes around seven days. Subsequently, the neuroblasts are differentiated into cortical neurons using a specific protocol that spans approximately 21 days.
 
 The human cell line used in this study is the **C4 cell line**. The cells were infected with the **pLV[Exp]-Puro-SYN1>GCaMP6s vector**, containing the human synapsin I promoter, the GCaMP6s green fluorescence calcium indicator, and the puromycin resistance gene. The puromycin selection was used to identify cells that incorporated the vector into their genome.
