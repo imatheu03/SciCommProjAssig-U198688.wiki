@@ -24,6 +24,8 @@ The study at hand describes a method for preparing rat primary cultures from emb
 
 In the first step, the **PDMS is prepared using the SYLGARD 184 Silicone Elastomer Kit**. A mixture of silicone elastomer base and curing agent is mixed and poured into a glass dish. It is then cured in an oven. The PDMS is designed with **different topographical patterns using printed board technology** to generate a master mold.
 
+![image](https://github.com/imatheu03/SciCommProjAssig-U198688/assets/132487259/1e9859a6-bf65-4033-89b9-66896bf3cd89)
+
 Next, the culture's base is prepared. Coverslips are cleaned using nitric acid, washed with distilled water, dehydrated in ethanol, and dried. The **PDMS patterned sheet is perforated and the molds are deposited over the coverslips**. The combinations of molds and coverslips are autoclaved to bond them together. A **coating of adhesive protein Poly-L-Lysine or Poly-D-Lysine** is applied, and the coverslips are placed in a culture plate.
 
 The dissection and culture maintenance process involves using **neurons from rat embryonic cortices**. **The cortical tissue is mechanically dissociated and neurons are suspended in plating medium**. The cultures are incubated under specific conditions. **Adenoassociated viruses carrying the GCamp6s calcium sensor** are used for infection. Continuous media changes are done to maintain the culture, and specific media compositions are used at different stages.
