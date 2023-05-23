@@ -8,7 +8,7 @@ As mentioned before, the NeuChip Project actively fosters partnerships and colla
 
 With its strong foundation and substantial funding, the NeuChip Project pushes the boundaries of our understanding of neural networks and brain function. By combining the expertise, resources, and collaborative spirit of its participants, the project maximises groundbreaking research in neuroscience.
 
-As the project evolves, it continues to attract additional funding and expand its network of collaborators. The success and recognition achieved by the NeuChip Project within the scientific community make it an appealing avenue for further research and exploration (and to young researchers). Overall, the project's ongoing advancements hold great promise for unlocking the mysteries of the brain and opening new possibilities for understanding and treating neurological disorders!
+As the project evolves, it continues to attract additional funding and expand its network of collaborators. The success and recognition achieved by the NeuChip Project within the scientific community make it an appealing avenue for further research and exploration (and to young researchers). Overall, the project's ongoing advancements hold **great promise for unlocking the mysteries of the brain and opening new possibilities for understanding and treating neurological disorders!**
 
 If you would like to investigate some more about this outstanding project, you can check their **online web**!
 https://neuchip.eu/
